@@ -355,7 +355,11 @@
           picker.add(new Option(a.textContent, a.getAttribute("href")));
         }
         picker.onchange = () => {
-          if (picker.value) location.assign(picker.value);
+          const match = /^template-([a-z0-9-]+)\.html$/.exec(picker.value);
+          if (match)
+            location.assign(
+              "./template-" + encodeURIComponent(match[1]) + ".html",
+            );
         };
         li.append(picker);
       }

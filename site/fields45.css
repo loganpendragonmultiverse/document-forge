@@ -1,0 +1,56 @@
+#fields [data-field]:focus-visible,
+.dfstep :focus-visible,
+.smart-area :focus-visible,
+#text-fit button:focus-visible {
+  outline: 3px solid #945008;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px #fff;
+}
+#fields [data-field] {
+  scroll-margin-block: 64px;
+}
+#text-fit button {
+  margin: 4px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#extras[open] {
+  max-height: min(88dvh, calc(var(--editor-height, 100vh) - 24px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+#extras .dfstep :is(input, select, textarea) {
+  font-size: 16px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+#smart-rows .smart-line label input:focus-visible {
+  outline-offset: 1px;
+}
+#starter-options {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#starter-options button {
+  background: #edf4ee;
+  color: #184837;
+}
+#starter-options button:hover {
+  background: #d8eadf;
+}
+.smart-area #starter-note {
+  font-size: 14px;
+}
+@media (max-width: 650px) {
+  #extras .dfrow button {
+    min-height: 44px;
+  }
+  #extras .dfstep textarea {
+    max-height: 28dvh;
+  }
+  #extras .dfstep {
+    overflow-wrap: anywhere;
+  }
+}

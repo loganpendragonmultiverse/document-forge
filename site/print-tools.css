@@ -1,0 +1,114 @@
+.smart-area.paper-tool {
+  max-width: 1170px !important;
+  padding-bottom: 24px;
+}
+.paper-grid {
+  display: grid;
+  grid-template-columns: minmax(330px, 0.88fr) minmax(0, 1.35fr);
+  gap: 32px;
+  align-items: start;
+}
+.paper-grid form {
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.paper-grid .pick {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  min-height: 42px;
+}
+.paper-grid .pick input {
+  margin: 0;
+  flex-shrink: 0;
+}
+.paper-grid fieldset {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #bed0c9;
+  min-width: 0;
+  margin: 4px 0 12px;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+.paper-grid legend,
+.paper-nav {
+  font: 600 14px/1.5 system-ui;
+  color: #25493d;
+}
+.paper-grid section {
+  background: #e8ece6;
+  padding: 0 20px 20px;
+  border-radius: 12px;
+}
+.paper-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  padding: 12px 0;
+}
+.paper-tool .paper-nav button {
+  width: auto;
+  padding: 5px 10px;
+  background: transparent;
+  color: #15483c;
+  border: 0;
+}
+.paper-tool button:disabled {
+  opacity: 0.46;
+  cursor: default;
+}
+.paper-tool button:not(:disabled):hover {
+  background: #276052;
+  color: white;
+}
+.paper-grid canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 3px 10px #1237321c;
+  background: white;
+}
+.paper-grid canvas[hidden],
+.paper-grid p:empty {
+  display: none;
+}
+.paper-grid #paper-warning {
+  color: #993111;
+}
+.paper-grid p {
+  font-size: 15px;
+}
+.paper-grid form p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 830px) {
+  .paper-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  .paper-tool .smart-head {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .paper-grid section {
+    padding: 0 12px 12px;
+  }
+  .paper-grid form .dfrow {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .paper-grid form button {
+    padding: 8px 4px;
+  }
+  .paper-grid .smart-head input[type="date"] {
+    min-width: 0;
+  }
+}
+@media (max-width: 370px) {
+  .paper-tool .smart-head {
+    grid-template-columns: 1fr;
+  }
+}

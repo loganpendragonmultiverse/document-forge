@@ -1,0 +1,240 @@
+#directory45[hidden],
+#browse45[hidden] {
+  display: none !important;
+}
+#directory45 summary {
+  padding: 1rem 0;
+  border-bottom: 1px solid #b8cac1;
+  cursor: pointer;
+}
+.filter45,
+.status45,
+#cards45 {
+  display: grid;
+  gap: 14px;
+  align-items: end;
+}
+.filter45 {
+  grid-template-columns: 1.35fr 1fr 1fr auto;
+  background: #e4ede7;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 22px 0;
+}
+.filter45 label,
+#cards45 small {
+  display: block;
+  font: 600 14px/1.45 system-ui;
+  color: #285449;
+  min-width: 0;
+}
+.filter45 input,
+.filter45 select,
+#browse45 button {
+  border: 1px solid #819d92;
+  border-radius: 7px;
+  background: white;
+  height: 46px;
+  box-sizing: border-box;
+  color: #153c36;
+  font: 16px system-ui;
+  padding: 0 10px;
+}
+.filter45 input,
+.filter45 select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+#browse45 button {
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0 15px;
+}
+#browse45 button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+#browse45 button:enabled:hover,
+#browse45 #next45:enabled {
+  background: #164f42;
+  color: #fff;
+}
+.status45 {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  font-size: 16px;
+}
+#cards45 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  list-style: none;
+  margin: 18px 0;
+  padding: 0;
+}
+#cards45 li {
+  margin: 0;
+  position: relative;
+  background: #fffefa;
+  border: 1px solid #cad8d1;
+  padding: 20px;
+  border-radius: 12px;
+}
+#cards45 li:hover,
+#cards45 li:focus-within {
+  border-color: #1b6652;
+  box-shadow: 0 4px 12px #153c3612;
+}
+#cards45 a {
+  display: block;
+  margin: 0.45em 0;
+  font:
+    normal 24px/1.16 Georgia,
+    serif;
+  color: #163733;
+  text-decoration: underline;
+  text-decoration-color: #b3cdc1;
+  text-underline-offset: 4px;
+}
+#cards45 a:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+#cards45 p,
+.tail45,
+.examples45 li p {
+  font: 16px/1.5 system-ui;
+  color: #425c55;
+  margin: 0;
+}
+.tail45 {
+  margin-top: 30px;
+}
+.examples45,
+.story45 blockquote {
+  border-left: 4px solid #316657;
+  padding: 4px 22px 14px;
+  background: #e6efe8;
+  margin: 24px 0;
+}
+.examples45 li {
+  margin: 0.9em 0;
+}
+.story45 {
+  max-width: 740px;
+  margin: 0 auto;
+  line-height: 1.65;
+  font-size: 18px;
+}
+.story45 h2 {
+  margin: 1.4em 0 0.35em;
+  line-height: 1.18;
+}
+.story45 blockquote {
+  padding-top: 16px;
+}
+.story45 .dfbtn {
+  white-space: normal;
+}
+.changelog-page .release43 {
+  padding-top: 8px;
+}
+.release43 h2 {
+  line-height: 1.18;
+}
+@media (max-width: 900px) {
+  .filter45,
+  #cards45 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  .filter45,
+  .status45,
+  #cards45 {
+    grid-template-columns: 1fr;
+  }
+  .filter45 {
+    padding: 14px;
+    gap: 10px;
+  }
+  .status45 {
+    gap: 8px;
+  }
+  .status45 span {
+    display: flex;
+    justify-content: space-between;
+  }
+  #cards45 li {
+    padding: 16px;
+  }
+  #cards45 a {
+    font-size: 22px;
+  }
+  .examples45 {
+    padding-left: 12px;
+  }
+  .examples45 ul {
+    padding-left: 18px;
+  }
+}
+
+#lower45:not([hidden]) {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+#found45 {
+  scroll-margin-top: 28px;
+}
+@media (max-width: 620px) {
+  .template-page:has(#browse45) h1 {
+    font-size: clamp(23px, 6.65vw, 32px);
+  }
+  .template-page:has(#browse45) .template-subtitle {
+    margin: 6px 0;
+    font-size: 15px;
+  }
+  .filter45 {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    margin: 14px 0;
+    padding: 10px;
+  }
+  .filter45 label {
+    grid-column: 1/-1;
+  }
+  .filter45 label:first-child {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .filter45 #clear45 {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .filter45 input,
+  .filter45 select {
+    margin-top: 2px;
+  }
+  .status45 {
+    grid-template-columns: 1fr auto;
+    font-size: 14px;
+  }
+  #browse45 button {
+    padding: 0 10px;
+    font-size: 15px;
+  }
+  .status45 span {
+    gap: 6px;
+  }
+}
+@media (max-width: 355px) {
+  .status45 {
+    grid-template-columns: 1fr;
+  }
+  #lower45 button {
+    padding: 0 6px;
+    font-size: 14px;
+  }
+}

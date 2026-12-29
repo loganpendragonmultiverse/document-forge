@@ -1,0 +1,314 @@
+.dfmain,
+.dfhome {
+  max-width: 1090px;
+  padding: clamp(22px, 5vw, 68px) 0;
+  margin: auto;
+}
+.dfhome {
+  padding: 24px 0 36px;
+}
+.dfmain h1 {
+  font:
+    normal clamp(32px, 5vw, 64px)/1.07 Georgia,
+    serif;
+  letter-spacing: -0.035em;
+  max-width: 900px;
+  margin: 10px 0 20px;
+}
+.dfmain h2,
+.dfhome h2,
+.dfpanel h2 {
+  font:
+    normal clamp(23px, 3vw, 34px)/1.2 Georgia,
+    serif;
+  margin: 24px 0 16px;
+}
+.dfkicker {
+  font: bold 11px system-ui;
+  letter-spacing: 2px;
+  color: #38635b;
+}
+.dflead {
+  max-width: 700px;
+  font-size: 18px;
+}
+.dfmain p,
+.dfpanel p,
+.dfhome p {
+  line-height: 1.6;
+  margin: 14px 0;
+  color: #40554e;
+}
+.dfgrid,
+#tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+.dfgrid a,
+.dfpanel,
+.dfcard {
+  display: block;
+  background: white;
+  border: 1px solid #d5ddd5;
+  border-radius: 14px;
+  padding: clamp(15px, 2vw, 28px);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.dfgrid a {
+  font-weight: 600;
+  color: #173d39;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.dfgrid a span {
+  float: right;
+  color: #55766c;
+}
+.dfgrid a:hover {
+  background: #e5eddc;
+}
+.dfpanel {
+  margin: 24px 0;
+}
+.dfrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0;
+}
+.dfrow > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.dfpanel label,
+#extras label,
+.dfrestore {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+.dfpanel input,
+.dfrow input,
+.dfrow select,
+#extras :is(input, textarea, select),
+.dfpanel textarea,
+.dfpanel select,
+.dfrestore input {
+  max-width: 100%;
+  padding: 10px;
+  border: 1px solid #a7b6b0;
+  border-radius: 7px;
+  font: 16px system-ui;
+  background: white;
+  color: #173d39;
+}
+.dfpanel input:not([type="checkbox"]),
+.dfpanel textarea {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+}
+.dfrow button,
+.dfpanel button,
+#extras button,
+.dfbtn {
+  display: inline-block;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #afc0b5;
+  color: #164038;
+  padding: 11px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font: 600 14px system-ui;
+}
+.dfbtn,
+.dfpanel .dfbtn,
+#extras .dfbtn {
+  background: #153f39;
+  color: white;
+}
+.dfbtn:hover,
+.dfrow button:hover,
+.dfpanel button:hover {
+  background: #2c594f;
+  color: white;
+}
+.dfpanel button:disabled {
+  opacity: 0.5;
+}
+.dfpreview {
+  margin: 10px;
+}
+.dftable,
+.dfline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.dftable b {
+  padding: 10px;
+  background: #eaf0e7;
+  overflow-wrap: anywhere;
+}
+.dfline {
+  grid-template-columns: 2fr 1fr 1fr auto;
+  align-items: center;
+}
+.dfline > * {
+  min-width: 0;
+}
+.dfcard canvas {
+  display: block;
+  width: 100%;
+  margin: 16px auto;
+  border: 1px solid #d2dad3;
+}
+.dfcard button {
+  margin: 3px;
+  padding: 8px;
+}
+#bench[data-task="redact"] #tiles {
+  display: block;
+}
+#sketch {
+  width: 100%;
+  touch-action: none;
+  background: #f5f7f2;
+  border: 1px dashed #799083;
+}
+#extras {
+  max-height: 87dvh;
+  overflow: auto;
+}
+.dfstep input:not([type="checkbox"]),
+.dfstep textarea,
+.dfstep select {
+  display: block;
+  width: 100%;
+  margin: 16px 0;
+}
+.dfrestore {
+  font-weight: 400;
+  font-size: 12px;
+}
+.dfrestore input {
+  font-size: 12px;
+  padding: 4px;
+}
+.has-document .dfhome,
+.dfwide .header,
+.dfwide .footer,
+.dfcompact .tools {
+  display: none !important;
+}
+.dfcompact .editor-layout {
+  grid-template-columns: 1fr;
+}
+.dfwide #editor {
+  background: #f6f5ef;
+  overflow: auto;
+  width: 100%;
+  max-width: none;
+}
+.dfcontrols {
+  padding: 0 10px;
+}
+.dfcontrols button {
+  font-size: 13px;
+  padding: 8px 11px;
+}
+.template-category[hidden],
+.template-grid li[hidden],
+.template-subcategory[hidden],
+[hidden] {
+  display: none !important;
+}
+.primary-nav {
+  flex-wrap: wrap;
+  gap: clamp(8px, 1.3vw, 22px);
+}
+.footer-links {
+  flex-wrap: wrap;
+}
+.dfpanel output {
+  font-weight: bold;
+}
+.dfpanel details {
+  margin: 15px 0;
+}
+.dfpanel summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.dfpanel a:not(.dfbtn) {
+  text-decoration: underline;
+}
+.dfmain :focus-visible,
+button:focus-visible {
+  outline: 3px solid #427561;
+  outline-offset: 3px;
+}
+@media (max-width: 720px) {
+  .dfmain,
+  .dfhome {
+    width: 92%;
+  }
+  .dfline,
+  .dftable {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dfmain h1 {
+    font-size: 36px;
+  }
+  .dfcontrols {
+    gap: 5px;
+  }
+  .dfcontrols button {
+    padding: 9px 7px;
+  }
+  .dfgrid {
+    gap: 9px;
+  }
+  .dfhome p {
+    font-size: 14px;
+  }
+  .primary-nav {
+    width: 100%;
+    justify-content: space-between;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .header.wrap {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 10px 14px;
+  }
+  .dfpanel {
+    padding: 15px;
+  }
+  .dfrow {
+    gap: 7px;
+  }
+  .dfrow label {
+    width: 100%;
+  }
+  .dfwide .dfcontrols {
+    position: sticky;
+    top: 0;
+    z-index: 6;
+    background: #f7f6ef;
+  }
+  .dfrestore input {
+    display: block;
+    margin: 6px auto;
+  }
+  .dfpanel button {
+    min-height: 42px;
+  }
+}

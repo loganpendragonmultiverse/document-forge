@@ -1,0 +1,119 @@
+#demo {
+  border: 1px solid #50644e;
+  border-radius: 7px;
+  padding: 11px 16px;
+  color: #234632;
+  background: #f1f7ea;
+  min-height: 44px;
+  font-weight: 700;
+}
+#demo:hover {
+  background: #dfedda;
+}
+#stepforward {
+  background: #224735;
+  color: #fff;
+  border-radius: 7px;
+  padding: 8px 13px;
+  font-size: 14px;
+}
+#editor .pagebar {
+  flex-wrap: wrap;
+}
+#editor button:focus-visible,
+#demo:focus-visible {
+  outline: 3px solid #ad510b;
+  outline-offset: 3px;
+}
+.dfstep input,
+.dfstep select,
+.dfstep textarea {
+  font-size: 17px !important;
+}
+dialog:has(.dfstep) {
+  max-height: calc(var(--editor-height, 90dvh) - 24px);
+  overflow: auto;
+  scroll-padding: 16px;
+}
+dialog:has(.dfstep) button {
+  min-height: 44px;
+}
+@media (max-width: 760px) {
+  #editor .dfcontrols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 8px;
+    align-items: center;
+  }
+  #editor .dfcontrols button {
+    font-size: 13px;
+    min-height: 42px;
+    padding: 6px 10px;
+  }
+  #editor .pagebar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    gap: 6px 10px;
+    font-size: 13px;
+    padding: 7px;
+    justify-content: center;
+  }
+  #editor .pagebar button,
+  #editor .pagebar input,
+  #editor .pagebar select {
+    min-height: 41px;
+    font-size: 16px;
+    min-width: 38px;
+  }
+  .pagebar-divider {
+    display: none;
+  }
+  #stepforward {
+    order: 2;
+  }
+  #editor .zoom-label {
+    order: 3;
+    font-size: 13px;
+  }
+  #editor .pagebar:before {
+    content: "";
+    order: 1;
+    width: 100%;
+    height: 0;
+  }
+  #editor #collapse {
+    order: -1;
+  }
+  #editor .document-bar {
+    flex-wrap: wrap;
+  }
+  #editor #filename {
+    overflow-wrap: anywhere;
+  }
+  #editor .page-scroll {
+    scroll-padding: 78px 12px;
+  }
+  #editor .dfcontrols #backup {
+    color: #234632;
+    font-weight: 650;
+  }
+  dialog:has(.dfstep) {
+    box-sizing: border-box;
+    margin: auto;
+    width: 96%;
+    max-width: 440px;
+    padding: 14px;
+  }
+  dialog:has(.dfstep) .dfrow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 5px;
+  }
+}
+#editor .pagebar select#zoom {
+  width: 104px;
+  max-width: 100%;
+}

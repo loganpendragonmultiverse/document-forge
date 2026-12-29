@@ -1,0 +1,66 @@
+#Home projects|Room or area,Project name|Sketch the layout on a separate page if it helps. Mark the units beside each measurement before ordering materials.|Measurements to double-check
+Room by room paint record|Room,Surface,Color code,Finish,Brand|Find the right paint for a touch-up months later.|Record the exact color code on the tin because two brands may use the same color name.
+Curtain measurement sheet|Window,Rod width,Drop,Panels,Hem|Plan curtains for several windows at once.|Measure from the actual hanging point to where the fabric should end.
+Light bulb inventory|Fixture,Base,Bulb type,Quantity,Spare|Match spare bulbs with the rooms that use them.|Copy the label from a working bulb to distinguish similar shapes.
+Appliance shopping comparison|Model,Opening,Depth,Delivery,Price|Check how a new appliance fits the space and the budget.|Allow room for an open door when comparing depths.
+Picture hanging plan|Piece,Wall,Center,Hook offset,Height|Lay out a group of pictures before marking the wall.|Measure from the top of each frame to its hanging point.
+Kitchen cabinet inventory|Cabinet,Shelf,Contents,Keep,Move to|Plan a kitchen reorganization shelf by shelf.|Put everyday items near the place where you use them most.
+Storage bin directory|Bin ID,Location,Contents,Owner|Find packed items without opening every box.|Use labels visible from the front of the shelf.
+Wallpaper roll estimate|Wall,Width,Drop,Strips,Repeat|Estimate how many lengths of wallpaper each wall needs.|Allow for matching the pattern at the top of each new strip.
+Household repair request list|Area,Problem,Photo ref,Reported,Reply|Collect small household repairs before requesting a visit.|Note when the issue occurs so a repairer can try to reproduce it.
+DIY tool borrowing log|Tool,Lender,Out,Due,Returned|Return borrowed tools with all their attachments.|Write down battery and charger counts on pickup.
+#Moving and settling in|Move date,Destination|Give each room the same short name on the floor plan and on the box labels. Share a copy with the people unloading.|First things to unpack
+Moving company comparison|Mover,Base quote,Extras,Coverage,Total|Compare quotes that include different moving services.|Check whether stairs, packing and long carries are included.
+Moving day timetable|Time,Place,Task,Person,Done|Coordinate handoffs between your old and new addresses.|Put fixed elevator or loading dock reservations on the sheet first.
+Moving truck load order|Load sequence,Room,Item,Position,Unload|Arrange a truck so essentials come out first.|Mark the items needed on arrival and leave them accessible.
+Box damage record|Box,Item,Condition,Photo ref,Action|Keep a record of items that arrived damaged.|Take a picture of the box label before separating the packaging.
+Change of address tracker|Organization,Method,Sent,Confirmed,Check|Keep track of who has your new mailing address.|Check the first piece of mail after a change before closing the entry.
+First night packing list|Item,For,Carry bag,Packed,Found|Separate first-night essentials from the main shipment.|Keep chargers and bedding where you can reach them after a late arrival.
+Donation pickup planner|Item,Quantity,Pickup by,Date,Collected|Coordinate donations before a move.|Confirm which large items the collector can take before moving them downstairs.
+Storage unit layout|Section,Row,Box ID,Contents,Access|Map a storage unit so you can reach frequently used items.|Label the aisle side of each stack and keep the entrance clear on your sketch.
+Unpacking priorities|Room,Box,Needed for,Open by,Done|Sort incoming boxes by what you will need first.|Finish one usable sleeping area before opening boxes of decorations.
+Moving cost record|Expense,Quote,Deposit,Balance,Actual|Reconcile moving costs after the last box arrives.|Include temporary storage and extra packing materials with the final invoices.
+#Family schedules|Household,Dates covered|Share only the details each helper needs. Keep changes in the last box until everyone has seen them.|Changes to confirm
+School pickup rota|Day,Activity,Pickup time,Driver,Backup|Organize rides home from school and activities.|Agree on a backup for days with early dismissal.
+After school routine|Time,Activity,Where,Bring,Done|Set out a predictable plan for the hours after school.|Add travel time between the last bell and the next activity.
+Babysitter evening schedule|Time,Activity,Supplies,Location,Notes|Leave a familiar evening routine for a sitter.|Include where to find the bedtime book or favorite toy.
+Family meal duties|Day,Cook,Prep,Wash up,Shopping|Share shopping, cooking and cleanup across the week.|Check evening commitments before assigning the cook.
+Pocket money ledger|Date,Reason,Added,Spent,Balance|Help a child keep track of money earned and spent.|Count the cash together and compare it with the last balance.
+Family activity ideas|Idea,Place,Cost,Time,Weather|Keep a short list of outings that suit different weekends.|Include one indoor option for a rainy afternoon.
+Birthday party checklist|Task,Person,By date,Cost,Done|Plan invitations, games and supplies for a birthday gathering.|Choose a date for confirming attendance before ordering food.
+School uniform inventory|Garment,Size,Have,Need,Cost|Check which school clothes still fit before shopping.|Set aside outgrown pieces before counting what is ready to wear.
+Holiday hosting plan|Guest group,Arrives,Room,Meals,Leaves|Work out sleeping arrangements for overlapping visits.|Mark the nights when one group leaves and another arrives.
+Household appointment planner|Date,Time,Person,Place,Bring|Keep appointments and paperwork together for the week.|Write when to leave home beside appointments across town.
+#Pets and animal care|Pet or group,Week of|Use the names and routines supplied by the owner. Leave any change that needs a reply in the notes box.|Updates for the owner
+Dog walking log|Day,Walker,Out,Back,Route|Show when each walk took place and who went along.|Describe the route briefly so a second walker can choose another one.
+Pet feeding record|Time,Food,Portion,Given by,Left|Keep several helpers from feeding the same meal twice.|Copy the owner’s portion instructions and mark the meal as soon as it is served.
+Pet boarding packing list|Item,Quantity,Label,Sent,Returned|Match a pet’s belongings at check-in and pickup.|Count removable covers and small toys separately.
+Grooming appointment log|Date,Groomer,Service,Cost,Next|Remember the grooming service you booked last time.|Keep a reference to a photo of the finished trim.
+Pet training practice|Cue,Setting,Attempts,Success,Reward|Track a training cue in different surroundings.|Compare a quiet practice session with one in a busier place.
+Pet sitting visit report|Visit,Arrival,Tasks,Departure,Update|Leave a short account of each home visit.|Mention where you left the lead and supplies after the last visit.
+Pet supply reorder list|Supply,Size,In stock,Order by,Source|Plan when to replenish regular pet supplies.|Use the number of packs left and how long a pack usually lasts.
+Pet care budget|Category,Expected,Actual,Frequency,Notes|Compare regular pet expenses with occasional purchases.|Keep one-time equipment purchases separate from monthly supplies.
+Dog daycare attendance|Pet ID,Arrived,Group,Collected,Staff|Match daycare arrivals to pickups at the end of a shift.|Use the booking reference when two pets share a name.
+Aquarium upkeep record|Tank,Date,Task,Equipment,Next due|Remember which tank received routine maintenance.|Record the filter model when a replacement part was fitted.
+#Personal records|Folder,Review date|Use a folder label or short reference. Leave passwords, identity numbers and full payment details off this index.|Records still missing
+Important papers index|Record,Owner,Original,Copy,Updated|Locate important documents without listing their contents.|Distinguish the signed original from scans stored elsewhere.
+Document renewal calendar|Document,Expires,Start by,Submitted,Received|Plan ahead for renewals that take time to process.|Use a reminder date that leaves time to gather the supporting papers.
+Personal archive inventory|Box,Years,Subject,Format,Location|Organize papers collected over several years.|Record the earliest and latest dates in a folder before sealing its box.
+Photo digitization tracker|Album,Pages,Scanned,Checked,Folder|Work through family albums without skipping a page.|Check captions and the backs of loose prints before putting them away.
+Borrowed items list|Object,From,Borrowed,Due,Returned|Remember which books and household items belong to friends.|Note the edition if you have your own copy of the same book.
+Household manual index|Model,Item,Manual,Page,Location|Find a manual and the page you use most often.|Use the model code on the appliance instead of the shop listing.
+Membership tracker|Group,Member,Cost,Renewal,Decision|Keep track of club memberships and renewal choices.|Note whether renewal is automatic before budgeting for the next term.
+Personal correspondence log|Date,Contact,Subject,Method,Reply due|Follow a request through several letters or calls.|Record the reference the other person gave you after each call.
+Keepsake catalog|Item,From,Year,Story,Stored in|Preserve the story behind a family object.|If the date is approximate, say so beside the year.
+Family history source list|Person,Event,Source,Page,Checked|Trace a family history entry back to its original source.|Distinguish a relative’s recollection from a dated record.
+#Personal planning|Focus,Time period|Choose a small step that fits the time available. Use the last box for changes you want to try next time.|What to try next
+Weekly priority planner|Outcome,First step,Day,Minutes,Done|Make room for the most important work in a busy week.|Schedule the first small action before estimating the rest of a large task.
+Daily time block sheet|From,Until,Plan,Actual,Move to|Compare the day you planned with the one you had.|Leave a gap between commitments so a late finish has somewhere to go.
+Habit practice tracker|Date,Activity,Target,Actual,Trigger|Notice which routines fit naturally into your day.|Name an existing routine that can remind you to start.
+Monthly reflection worksheet|Moment,What worked,Obstacle,Change|Turn a month of experiences into practical plans.|Use a specific event you can remember instead of rating the whole month.
+Personal project shortlist|Idea,Why now,Effort,Cost,Decision|Choose a side project based on available time and materials.|Name the smallest useful result you could finish in one weekend.
+Errand route planner|Stop,Area,Closes,Pick up,Done|Group errands around closing times and travel distance.|Put returns and receipts in the bag before leaving home.
+Learning wish list|Skill,Reason,Resource,Time,Try by|Choose the next skill to explore in your spare time.|Try a short sample lesson before committing to a full course.
+Weekend planning sheet|Time,Plan,With,Cost,Backup|Fit errands and downtime around fixed weekend plans.|Set aside one open block in case earlier plans run long.
+Personal challenge log|Day,Goal,Result,What helped|Record progress on a short personal challenge.|Use a measure you can repeat in the same way each day.
+Decision comparison worksheet|Criterion,Importance,Option A,Option B|Compare two choices against the things you care about.|Mark any requirement that rules out an option before weighing the smaller differences.

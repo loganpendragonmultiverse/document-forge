@@ -1,0 +1,66 @@
+#Delivery and transport|Depot,Shift date|Use order numbers instead of private customer details. Match the final count to the dispatch records.|Exceptions for dispatch
+Courier pickup log|Order,Collection point,Ready,Picked up,Driver|See which packages still need collecting before the last run.|Record the actual handover time when a parcel is ready early.
+Failed delivery log|Stop,Reference,Attempt,Reason,Retry|Arrange another attempt for deliveries that could not be completed.|Note whether the next driver needs a different time window or corrected directions.
+Driver shift handover|Vehicle,Current load,Next stop,Due,Driver|Transfer unfinished deliveries to the next driver.|Count the parcels left in the vehicle before handing over the keys.
+Delivery proof index|Order,Stop,Time,Proof ref,Checked|Find the receipt or photograph linked to a delivery.|Use the reference from the dispatch system instead of copying a signature.
+Pallet exchange record|Location,Type,Delivered,Collected,Balance|Reconcile reusable pallets with each customer.|Keep different pallet sizes on separate lines because they may have different return terms.
+Loading dock calendar|Door,Carrier,Arrival,Departure,Load ID|Reserve unloading space for arriving vehicles.|Check which doors will still be occupied at the next shift change.
+Fleet fuel purchase log|Vehicle,Driver ID,Volume,Cost,Receipt|Match fuel receipts to individual vehicles in a fleet.|Compare the station receipt with the vehicle assignment for that shift.
+Freight quote comparison|Carrier,Transit,Base,Extras,Total|Compare freight prices for the same shipment.|Include any appointment and lift charges before choosing a quote.
+Route delay record|Stop,Planned,Actual,Delay,Reason|Find recurring delays on a regular route.|Record time spent waiting separately from time spent unloading.
+Dispatch closeout sheet|Route,Sent,Delivered,Returned,Open|Account for packages at the end of a delivery shift.|Explain any difference between the dispatched count and the completed and returned totals.
+#Small production runs|Workshop,Batch ID|Keep a separate record for each batch. Put the batch number on supporting sheets and samples.|Changes for the next run
+Production batch record|Step,Operator,Started,Finished,Output|Trace a batch through the steps used to make it.|Record the output at each stage so you can locate a loss between steps.
+Bill of materials|Part,Specification,Per unit,Run size,Total|Calculate the number of components needed for an order.|Count parts used in more than one assembly before placing the order.
+Production capacity planner|Station,Available,Per unit,Capacity,Booked|Find the workstation that limits a production run.|Use minutes throughout and deduct planned setup time before dividing.
+Machine changeover sheet|Task,From setup,To setup,Minutes,Done|Compare the time needed to switch between products.|Separate the steps you can finish before the previous run ends.
+First piece inspection|Feature,Target,Measured,Result,Initials|Compare the first item in a run with the approved sample.|Record the unit beside each measurement so another person can repeat the check.
+Rework register|Item,Issue,Correction,Retested,Result|Keep repaired items separate until someone checks them again.|Include the original inspection reference when recording a second test.
+Scrap material tally|Material,Quantity,Unit,Cause,Value|Identify where material is being lost in a small workshop.|Distinguish reusable offcuts from pieces that have to be discarded.
+Tool calibration planner|Tool ID,Last check,Next due,Provider,Ref|Keep track of upcoming instrument checks.|Use the equipment ID printed on the record returned by the provider.
+Packaging quality checklist|Package,Label,Contents,Seal,Result|Check finished packages before putting them into stock.|Compare the product variation on the label with the actual contents.
+Production yield worksheet|Stage,Started,Accepted,Rejected,Yield|Compare the proportion of usable units at each step.|Divide the accepted count by the number that entered that stage.
+#Farm and market|Farm or stall,Market date|Use one selling unit for each line. Keep a separate entry when the same item sells by the bunch and by weight.|Changes for the next market
+Farmers market load list|Product,Unit,Loaded,Returned,Sold|Work out what sold from the quantities taken to market.|Record samples and damaged items before treating a difference as a sale.
+Crop planting calendar|Plot,Crop,Sow,Plant out,Harvest|Fit several crops into a season of available space.|Check when a bed will be clear before assigning its next crop.
+Farm stand price list|Produce,Grade,Unit,Price,Offer|Give everyone at the stand the same prices for the day.|Make the selling unit visible when a price is for a bundle.
+Produce box packing sheet|Box size,Item,Per box,Box count,Needed|Calculate how much produce to set aside for weekly boxes.|Make a separate entry for substitutions so the standard count stays clear.
+Market stall cash count|Note or coin,Opening,Closing,Change|Check the cash taken at a market stall against the float.|Note any cash removed during the day before comparing with recorded sales.
+Greenhouse bench map|Bench,Tray,Variety,Sown,Move by|Find trays in a busy greenhouse and plan when to move them.|Label both ends of a bench if workers approach from either direction.
+Farm equipment hours log|Machine,Start meter,End meter,Hours,Task|Allocate equipment time to field jobs.|Note the meter reading when changing from one job to the next.
+Orchard picking sheet|Block,Variety,Bins,Weight,Grade|Match harvested fruit to its orchard block.|Use a different row for each grade when a bin is sorted.
+Flower order recipe|Stem,Color,Per bunch,Bunches,Needed|Count stems for several matching bouquets.|Make one sample bunch and check the stem count before scaling it up.
+Market preorder pickup|Order ID,Bags,Pickup time,Paid,Collected|Keep advance orders separate from stock for sale at the stall.|Number every bag in a multiple-bag order so none are left behind.
+#Salon and appointments|Business,Schedule date|Use booking references on copies kept at a public desk. Record the timing of any changes in the notes box.|Calls to return
+Salon appointment book|Time,Booking,Service,Stylist,Finish|Schedule salon appointments by expected finishing time.|Leave enough space for the next person to use the chair after cleanup.
+Service duration study|Service,Booked,Actual,Setup,Overrun|Adjust future booking lengths using recent appointments.|Time preparation and cleanup separately from the appointment itself.
+Appointment cancellation log|Reference,Slot,Canceled,Rebooked,Filled|Find canceled appointments that are still available.|List a replacement booking only after the customer has confirmed it.
+Appointment reminder sheet|Booking,Time,Method,Sent,Response|Check which upcoming visits have been confirmed.|Use the contact method the customer asked for, without copying the address here.
+Stylist chair rotation|Chair,Person,From,To,Reset|Coordinate workstations when several people share a salon.|Add a short reset period before assigning the same chair again.
+Service menu pricing sheet|Service,Minutes,Supplies,Labor,Price|Review the price of services with different time requirements.|Include materials used in small amounts by estimating the cost per appointment.
+Retail product consultation|Preference,Option,Size,Price,Decision|Remember which products a customer compared during a visit.|Record the size they tried when the same product comes in several versions.
+Gift voucher register|Voucher ref,Issued,Value,Used,Balance|Keep a running balance on partially redeemed gift vouchers.|Use an internal reference and leave the redemption code off the shared copy.
+Daily booking summary|Service,Booked,Attended,Canceled,Open|Count appointments by service at the end of a day.|Separate unfilled slots from appointments that were canceled and then rebooked.
+Walk in queue sheet|Number,Arrived,Service,Called,Started|Keep walk-in customers in order without displaying names.|Write the start time as well as the call time to measure the actual wait.
+#Marketing and outreach|Campaign,Reporting dates|Use a consistent date range for comparisons. Keep links to the original work with the campaign folder.|What to test next
+Campaign brief worksheet|Audience,Offer,Channel,Action,Measure|Plan what you want people to do after seeing a campaign.|Choose a measure tied to the action, such as a completed booking.
+Newsletter issue planner|Section,Topic,Writer,Link,Ready|Coordinate the parts of a newsletter before it goes out.|Choose a single destination for each section and open the link before sending.
+Advertising spend tracker|Channel,Planned,Spent,Results,Cost each|Compare the cost of the same result across advertising channels.|Count the same kind of result on each line before comparing costs.
+Landing page test planner|Page,Change,Goal,Start,Result|Keep a record of changes to a public web page.|Write down the previous wording so you can explain what visitors saw.
+Customer interview notes|Topic,Question,Reply,Follow-up|Learn how customers handled a recent task.|Ask about the last time the problem happened before describing your idea.
+Referral source tracker|Source,Inquiries,Booked,Completed,Value|See which introductions led to completed work.|Separate the original referral from later repeat orders.
+Promotion calendar|Offer,Channel,Starts,Ends,Remove by|Coordinate start and end dates for limited offers.|Schedule a check of old banners the day after the offer ends.
+Media pitch tracker|Outlet,Angle,Sent,Reply,Next date|Keep a record of story ideas sent to publications.|Use the actual subject of the pitch to avoid repeating it to the same editor.
+Brand asset approval list|Asset,Use,Version,Reviewer,Approved|Identify which artwork is ready for a particular channel.|Record approval for print and web separately when the files differ.
+Customer testimonial index|Reference,Topic,Permission,Where used,Review|Find the permission record behind a public customer quote.|Keep the approved wording with its source and record any limits on reuse.
+#Web and design|Site or product,Release name|Use page paths that another person can open. Keep passwords and private test data out of screenshots and notes.|Items to revisit before launch
+Website page inventory|Page,Parent,Purpose,Owner,Status|Map a website before changing its navigation.|Mark pages that visitors can reach only through an old bookmark.
+Content migration map|Old page,Keep,New page,Reviewer|Decide which parts of an old page belong on its replacement.|Record any attachments that need to move along with the text.
+Image alt text worksheet|Image,Context,Purpose,Description|Write descriptions that make sense where an image appears.|A product photo may need different words in a catalog and a repair guide.
+Website form test sheet|Form,Input,Expected,Actual,Fix|Check how a form responds to valid and missing entries.|Use fictional information in a test environment and check the confirmation screen.
+Navigation task test|Goal,First click,Path,Outcome|Observe whether someone can find a page on their own.|Ask for a task in ordinary language without saying the menu label.
+Design component inventory|Component,Variant,Page,State,Owner|Locate different versions of the same interface element.|Include empty and error states along with the usual appearance.
+Responsive layout checklist|Page,Width,Issue,Fix,Retest|Find text and controls that stop fitting on small screens.|Check the longest real label before marking a layout complete.
+Website launch handoff|Area,Owner,Guide,Verified,Renewal|Give the next site maintainer a map of responsibilities.|Refer to the approved access process instead of writing down login details.
+Search query page planner|Question,Page,Answer,Next action|Match a visitor question to the page that answers it best.|Compare the existing answers before planning another page about the same subject.
+Broken link repair log|Source page,Old link,Replacement,Checked|Track broken links from discovery through a second click.|Open the replacement from the original page to check the full path.

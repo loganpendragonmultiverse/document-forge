@@ -1,0 +1,88 @@
+#Freelance
+Project brief|Client,Project lead|Goal,Audience,Deliverable,Approval by|Define one measurable outcome and name who accepts the work.
+Creative revision log|Project,Version|Page or item,Change requested,Owner,Due|Group revisions by version so an approved edit stays traceable.
+Client onboarding|Client,Kickoff date|Access needed,Provided by,Due,Status|List access owners and keep passwords out of this sheet.
+Freelance estimate|Prepared for,Valid through|Service,Quantity,Rate,Subtotal|Break the quote into units and spell out exclusions below.
+Project milestones|Project,Sponsor|Milestone,Acceptance test,Owner,Target|Use one row per handoff and describe how it will be checked.
+Content calendar|Channel,Month|Publish date,Topic,Editor,Stage|Schedule drafts and record which pieces are ready for release.
+Design asset register|Client,Campaign|File name,Format,Usage rights,Expiry|Track license limits before handing over final assets.
+Discovery interview|Organization,Interview date|Question,Answer,Evidence,Follow up|Separate confirmed needs from assumptions to revisit.
+#Small business
+Purchase order|Order number,Supplier|Item or SKU,Units,Unit cost,Line total|Match supplier item codes to the order and record delivery terms below.
+Stock count|Location,Count date|SKU or item,Expected,Counted,Variance|Compare the shelf count with the inventory record before adjustment.
+Cash drawer closeout|Register,Shift|Denomination,Count,Value,Checked by|Reconcile the counted cash with the expected closing balance.
+Supplier comparison|Purchase,Decision date|Vendor,Unit price,Lead time,Terms|Compare equivalent quantities and include shipping in the decision.
+Delivery manifest|Route,Driver|Stop,Package ID,Quantity,Received by|Record each handoff and describe exceptions below.
+Customer return|Order number,Customer|Returned item,Condition,Reason,Action|Match each return to its original order and record the resolution.
+Meeting action list|Meeting,Date|Decision,Next action,Owner,Deadline|Assign one accountable person to each decision.
+Shift schedule|Department,Week of|Team member,Day,Start,End|Use a consistent time zone and flag uncovered periods below.
+Petty cash voucher|Custodian,Reporting period|Date,Purpose,Receipt ID,Amount|Attach matching receipts and record the remaining float.
+#Employment
+Leave request|Employee,Manager|Start date,End date,Hours,Leave type|List requested dates and identify coverage without private medical details.
+New hire checklist|Employee,Start date|Setup task,Assigned to,Due,Completed|Cover equipment, orientation and introductions before the first shift.
+Training record|Participant,Supervisor|Course,Trainer,Completed,Renewal|Record completion dates and any refresher deadlines.
+Interview scorecard|Role,Candidate|Job skill,Work example,Score,Reviewer|Apply the same job-related criteria to each work example.
+Offboarding checklist|Employee,Last day|Asset or access,Action,Owner,Confirmed|Confirm returned items and closed access with the responsible team.
+Overtime request|Employee,Pay period|Date,Assignment,Extra hours,Approval|Explain why extra time is needed and record the approval.
+Remote work plan|Team,Effective week|Day,Location,Core hours,Contact|Identify handoff windows and coverage for each workday.
+#Rental property
+Property inspection|Address,Inspection date|Area,Condition,Photo ID,Follow up|Walk each area in order and connect observations to dated photos.
+Rent payment log|Unit,Year|Period,Amount due,Received,Balance|Track each payment separately and reference receipts below.
+Appliance inventory|Property,Unit|Appliance,Model,Serial,Condition|Record model numbers and the condition at handover.
+Property maintenance log|Building,Manager|Date,Work performed,Vendor,Cost|Keep repair history together with invoice references.
+Cleaning walkthrough|Unit,Walkthrough date|Room,Task,Completed,Recheck|Mark areas that need another pass before handover.
+Utility transfer list|Address,Move date|Utility,Provider,Change date,Confirmed|Track service changes without writing account passwords.
+Furnished rental inventory|Unit,Handover date|Furniture,Room,Quantity,Condition|Record each item and flag existing wear in the notes.
+#Personal finance
+Monthly household budget|Month,Household|Category,Planned,Actual,Difference|Compare spending against your plan and flag categories to revise.
+Bill tracker|Month,Prepared by|Payee,Due date,Amount,Paid date|Record payment dates alongside each due date.
+Savings goal tracker|Goal,Target amount|Date,Contribution,Running total,Remaining|Update the remaining amount after every contribution.
+Subscription inventory|Review date,Owner|Service,Frequency,Cost,Renewal|List renewal dates and note any subscriptions to review.
+Weekly spending diary|Week of,Spending limit|Date,Purchase,Category,Cost|Log purchases as they happen and compare the total to the limit.
+Travel budget|Destination,Travel dates|Expense,Estimate,Actual,Currency|Record the currency for each cost before adding mixed expenses.
+Payment installment log|Reference,Starting balance|Due date,Paid date,Payment,Balance|Use the statement balance after each posted payment.
+#Home and family
+Emergency contacts|Household,Updated on|Name,Relationship,Phone,Alternate|Check each number and keep the completed sheet somewhere accessible.
+Household inventory|Room,Inventory date|Item,Serial or ID,Purchase date,Photo ID|Reference photos or receipts for items you want to track.
+Pet care instructions|Pet,Sitter|Time,Food or task,Amount,Notes|Include feeding routines and the owner contact in the notes.
+Moving checklist|Move date,Destination|Task,Deadline,Assigned to,Done|Work backward from moving day to schedule each task.
+Home upkeep calendar|Home,Year|Month,Maintenance task,Provider,Last done|Schedule recurring work and note completed visits.
+Meal planner|Week of,Servings|Day,Breakfast,Lunch,Dinner|Plan meals for each day and list shopping needs below.
+House sitter handoff|Homeowner,Dates away|Routine,Frequency,Location,Contact|Describe regular household routines without recording access codes.
+Packing inventory|Trip,Departure date|Item,Needed,Packed,Bag|Match quantities to luggage and flag last-minute items.
+#Automotive
+Vehicle maintenance record|Vehicle,Year|Date,Odometer,Service,Cost|Record mileage at each service and the next scheduled visit.
+Repair estimate|Vehicle,Shop|Part or service,Parts,Labor,Subtotal|Separate parts and labor and flag optional work.
+Vehicle condition report|Vehicle,Inspection date|Area,Observation,Photo,Next step|Document visible condition at pickup and return.
+Fuel log|Vehicle,Unit of measure|Date,Odometer,Volume,Cost|Use a consistent unit for fuel volume across entries.
+Vehicle trip sheet|Driver,Vehicle|Destination,Start reading,End reading,Distance|Record readings at each stop and reconcile total distance.
+Fleet assignment|Depot,Shift|Vehicle ID,Driver,Time out,Time in|Track vehicle custody and flag late returns.
+#Education
+Reading log|Reader,Month|Title,Date,Pages,Minutes|Track each reading session and summarize a favorite passage below.
+Assignment planner|Student,Term|Assignment,Course,Due,Progress|Sort tasks by deadline and note the next step.
+Attendance sheet|Class,Session date|Name,Arrival,Departure,Status|Use consistent attendance codes and explain them below.
+Study timetable|Week of,Student|Time block,Topic,Activity,Goal|Break revision into focused sessions with a target for each.
+Lesson outline|Class,Lesson date|Objective,Activity,Minutes,Check|Connect each activity to a way to check understanding.
+Book loan register|Library,Term|Book,Borrower,Due,Returned|Track return dates and note follow-up for overdue books.
+Project research log|Topic,Researcher|Source,Page,Finding,Follow up|Capture references while reading so you can locate evidence later.
+#Contractors
+Work order|Job number,Site|Task,Assigned to,Due,Status|List requested work and name the person handling each task.
+Material list|Job,Prepared by|Material,Specification,Quantity,Unit|Include sizes and units so orders can be checked on delivery.
+Job completion report|Client,Completion date|Work item,Result,Checked by,Pending|Separate finished work from items awaiting a return visit.
+Site visit log|Project,Site lead|Date,Visitor,Purpose,Action|Record site decisions and the person responsible for follow-up.
+Change request|Project,Request number|Change,Reason,Cost impact,Time impact|Describe changes to the agreed scope before work proceeds.
+Labor cost sheet|Job,Week ending|Trade,Hours,Rate,Cost|Match hours to work records and calculate each trade separately.
+Tool inventory|Crew,Location|Tool,Asset ID,Condition,Assigned to|Identify missing tools and their last assigned custodian.
+Job cost estimate|Client,Estimate date|Cost item,Units,Unit price,Extension|Separate materials and labor and note assumptions below.
+#Events
+Event budget|Event,Event date|Category,Estimate,Committed,Paid|Compare committed costs with amounts already paid.
+Guest list|Occasion,RSVP deadline|Guest,Party size,Response,Table|Count confirmed attendees before assigning seats.
+Vendor checklist|Event,Coordinator|Vendor,Service,Arrival,Confirmed|Confirm arrival windows and note the on-site contact.
+Event run sheet|Venue,Event date|Time,Cue,Lead,Location|Plan transitions in time order and identify the cue caller.
+Volunteer roster|Event,Shift lead|Volunteer,Station,Start,End|Assign stations and flag gaps in coverage.
+Registration log|Session,Date|Attendee,Group,Arrival,Badge|Match each arrival with a registration and badge.
+Venue comparison|Event,Target date|Venue,Capacity,Rate,Available|Compare capacity and included services before selecting a venue.
+Equipment setup list|Venue,Setup time|Equipment,Quantity,Position,Tested|Record where each item belongs and confirm setup.
+Catering count|Event,Final count date|Meal option,Adults,Children,Total|Reconcile portions with the confirmed guest count.
+Exhibitor directory|Show,Hall|Exhibitor,Booth,Contact,Setup slot|Coordinate arrivals by booth and setup window.
+Event debrief|Event,Review date|Observation,Impact,Improvement,Owner|Turn feedback into assigned improvements for the next event.

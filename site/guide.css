@@ -1,0 +1,240 @@
+.read45 {
+  max-width: 770px;
+  margin: auto;
+  padding: 38px 0 66px;
+  color: #213b37;
+  line-height: 1.74;
+  font-size: 1.09rem;
+  overflow-wrap: anywhere;
+}
+.read45 h1,
+.hub45 h1 {
+  font:
+    normal clamp(2.1rem, 4.2vw, 3.38rem)/1.08 Georgia,
+    serif;
+  letter-spacing: -0.026em;
+  margin: 16px 0 22px;
+  text-wrap: balance;
+}
+.read45 h2,
+.hub45 h2 {
+  font:
+    normal clamp(1.46rem, 3vw, 1.95rem)/1.19 Georgia,
+    serif;
+  margin: 36px 0 12px;
+  text-wrap: balance;
+}
+.read45 h3 {
+  font:
+    normal 1.32rem Georgia,
+    serif;
+}
+.read45 p,
+.read45 ul,
+.read45 li {
+  margin: 12px 0;
+}
+.read45 figure {
+  margin: 12px 0;
+}
+.read45 img {
+  max-width: 100%;
+}
+.read45 .path45,
+.read45 .meta45 {
+  font-size: 0.93rem;
+  color: #4a6158;
+}
+.read45 a:not(.dfbtn),
+.hub45 a {
+  text-underline-offset: 0.18em;
+  color: #155448;
+}
+.read45 blockquote,
+.read45 .practice45 {
+  margin: 22px 0;
+  padding: 18px 22px;
+  background: #e5eee6;
+  border-left: 4px solid #216659;
+  color: #183e36;
+}
+.read45 .practice45 h3 {
+  margin: 0 0 12px;
+}
+.read45 .practice45 output {
+  font-weight: bold;
+  display: block;
+  margin-top: 14px;
+}
+.practice45 .numbers45,
+.hub45 .filter45 {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+.practice45 label,
+.hub45 label {
+  flex: 1 1 145px;
+  font-size: 1rem;
+  min-width: 0;
+}
+.practice45 input,
+.hub45 input,
+.hub45 select {
+  display: block;
+  box-sizing: border-box;
+  font: inherit;
+  width: 100%;
+  max-width: 100%;
+  padding: 10px;
+  background: white;
+  border: 1px solid #75958d;
+  border-radius: 7px;
+  color: #15352e;
+  min-height: 46px;
+}
+.read45 .tab45 {
+  overflow: auto;
+  border: 1px solid #c2d5ce;
+  border-radius: 12px;
+  margin: 21px 0;
+  background: white;
+}
+.read45 table {
+  border-collapse: collapse;
+  min-width: 100%;
+  font-variant-numeric: tabular-nums;
+  font-size: 1rem;
+}
+.read45 td,
+.read45 th {
+  text-align: left;
+  padding: 11px 14px;
+  border-bottom: 1px solid #dce5e0;
+  min-width: 82px;
+  overflow-wrap: normal;
+  vertical-align: top;
+}
+.read45 th {
+  color: white;
+  background: #15483e;
+}
+.read45 tr:last-child td {
+  border: 0;
+}
+.read45 .next45 {
+  border-top: 1px solid #b9ccc2;
+  padding-top: 24px;
+  margin-top: 32px;
+}
+.read45 .next45 a {
+  display: block;
+  width: fit-content;
+  margin: 10px 0;
+}
+.hub45 {
+  padding: 46px 0 66px;
+  max-width: 1050px;
+  margin: auto;
+  color: #203935;
+}
+.hub45 .filter45 {
+  padding: 20px;
+  background: #e3ede6;
+  border-radius: 14px;
+  margin-top: 26px;
+}
+.hub45 .filter45 label:first-child {
+  flex-grow: 2;
+}
+.hub45 [hidden] {
+  display: none !important;
+}
+.hub45 summary {
+  cursor: pointer;
+  font:
+    normal 1.55rem Georgia,
+    serif;
+  padding: 18px 0;
+}
+.hub45 summary small {
+  font: normal 1rem sans-serif;
+  margin-left: 0.5em;
+}
+.hub45 details {
+  border-top: 1px solid #b7cbc1;
+}
+.hub45 ul {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  margin: 0 0 24px;
+}
+.hub45 li {
+  border: 1px solid #c4d6cc;
+  background: white;
+  padding: 18px;
+  border-radius: 13px;
+  line-height: 1.53;
+}
+.hub45 li a {
+  font:
+    normal 1.26rem/1.32 Georgia,
+    serif;
+}
+.hub45 li p {
+  margin: 10px 0 0;
+  font-size: 1rem;
+}
+.hub45 #hits45 {
+  min-height: 1.6em;
+  margin: 15px 0 20px;
+}
+@media (max-width: 600px) {
+  .read45,
+  .hub45 {
+    padding-top: 24px;
+  }
+  .read45 {
+    font-size: 1.02rem;
+  }
+  .read45 .tab45 td,
+  .read45 .tab45 th {
+    min-width: 56px;
+    font-size: 0.91rem;
+    padding: 9px 6px;
+  }
+  .read45 .practice45 {
+    padding: 12px;
+  }
+  .hub45 summary {
+    font-size: 1.34rem;
+  }
+  .hub45 label {
+    flex-basis: 100%;
+  }
+}
+@media print {
+  .read45 .next45,
+  .read45 .path45,
+  .read45 .dfbtn {
+    display: none;
+  }
+  .read45 .tab45 {
+    overflow: visible;
+  }
+  .read45 th {
+    color: black;
+  }
+  .read45 .practice45,
+  .read45 tr,
+  .read45 blockquote {
+    break-inside: avoid;
+  }
+  .read45 h2 {
+    break-after: avoid;
+  }
+}

@@ -1,0 +1,66 @@
+#Independent work|Client,Project|Keep the scope you agreed to nearby. Use the last box to list anything you still need from your client.|Questions for the client
+Freelance rate worksheet|Service,Hours,Costs,Target pay,Rate|Price a job that mixes desk work with travel or materials.|Include time spent on calls and revisions when working out the hourly rate.
+Scope of work planner|Deliverable,Included,Excluded,Due|Spell out exactly what goes into a project quote.|For a logo, list file types and how many rounds of changes the price includes.
+New client intake form|Question,Answer,Source,Check by|Gather the details you need before accepting a project.|Ask who will supply the original files and who has the final say.
+Client kickoff agenda|Topic,Question,Decision,Owner|Settle working arrangements at the first meeting.|Agree on one place for feedback before several people send changes.
+Billable time log|Date,Activity,Start,Stop,Billable|Separate client work from time spent running your business.|Split a work session at the point you switched clients.
+Project fee breakdown|Phase,Hours,Rate,Expenses,Subtotal|Show a client how you arrived at a fixed fee.|Put outside purchases on the phase where they happen so they appear only once.
+Creative brief questionnaire|Prompt,Response,Example,Priority|Find out what a client wants a design to communicate.|Ask what a first-time visitor should notice and what they should do next.
+Client asset request list|Asset,Format,Owner,Needed by,Received|Request the files you need before starting production.|Ask for the editable logo as well as a preview you can open quickly.
+Revision allowance tracker|Round,Request,Included,Extra time,Agreed|Show when a change uses up a round of revisions.|Group comments on the same draft before counting another round.
+Client handover index|Item,Version,Location,Opens with|Tell a client which final files to use and where to find them.|Label editable originals separately from copies intended for printing.
+#Office administration|Office,Week starting|Use short references that your colleagues will recognize. Put unresolved items in the handoff box.|Next shift
+Incoming mail register|Received,Sender,Reference,To,Delivered|Route incoming mail from the front desk to the right person.|Record a parcel reference without copying private contents.
+Outgoing mail register|Date,Department,Destination,Method,Cost|Match outgoing letters and parcels with postage charges.|Keep a receipt reference for anything sent with tracking.
+Meeting room reset sheet|Room,Layout,Seats,Equipment,Checked|Return shared rooms to their usual setup after a meeting.|Count cables and adapters before moving the display cart.
+Office supply issue log|Supply,Issued to,Units,Date,Left|See which supplies leave the cupboard between stock checks.|Count pens individually if people take them out of the box.
+Front desk message pad|Time,For,Caller,Message,Returned|Pass on short phone messages across desk shifts.|Confirm the preferred callback time while the caller is still on the line.
+Document routing slip|Document,From,To,Action,By|Send a file through several reviewers in sequence.|Write what each person should check before passing it along.
+Office move seating plan|Person,Old desk,New desk,Box ID,Ready|Match moving boxes to desks during an office reshuffle.|Give every workstation a number before packing shared items.
+Printer usage tally|Date,Team,Job,Color,Mono|Separate color and black-and-white printing by department.|Count printed sides consistently when a job uses both sides of the paper.
+Shared vehicle booking log|Vehicle,Driver,Out,Back by,Returned|Reserve a pool vehicle and confirm when it becomes available.|Include time to refuel before the next booking.
+Visitor appointment list|Time,Host,Visitor ref,Room,Arrived|Prepare reception for expected visitors without a public sign-in list.|Use a booking reference if people can see the desk from the waiting area.
+#Bookkeeping prep|Business,Reporting period|Use receipt numbers instead of account numbers. Check the totals against your source documents before handing them over.|Items to reconcile
+Daily sales summary|Channel,Gross,Returns,Fees,Net|Combine counter sales and online orders for one trading day.|Record sales under the day they took place and note later payouts below.
+Cash deposit worksheet|Denomination,Count,Value,Set aside,Deposit|Count cash for deposit while keeping the next shift’s float.|Keep the opening float separate so it does not inflate today’s sales.
+Receipt filing index|Date,Merchant,Category,Total,File ref|Find a receipt later by merchant, date or folder reference.|Use the same short reference on the paper envelope and the scan.
+Unmatched bank entries|Date,Description,Amount,Possible match,Status|Set aside entries you cannot immediately identify.|A single deposit can cover several sales. Check the payout summary before marking it missing.
+Monthly books checklist|Task,Source,Through,Done by,Open item|Prepare the month’s records for a bookkeeper.|Check that the final statement covers the last day of the month.
+Customer balance statement|Date,Reference,Charge,Payment,Balance|Summarize activity on a customer account over one period.|Start with the balance carried forward, then add charges and subtract payments in date order.
+Supplier statement check|Invoice,Statement,Your record,Gap,Reason|Find invoices missing from your copy of a supplier statement.|A credit issued near month-end may appear in the next statement.
+Cash flow forecast|Week,Opening,Money in,Money out,Closing|Estimate how much cash will be available each week.|Move an expected payment to the week you expect to receive it.
+Small business overhead list|Expense,Frequency,Cost,Monthly share|Compare recurring business costs on a monthly basis.|For a yearly subscription, divide the full price by twelve before adding it to monthly costs.
+Outstanding check register|Check no.,Issued,Payee,Amount,Cleared|Identify issued checks that have yet to appear on a statement.|Compare by check number when several payments have the same amount.
+#Cleaning services|Site,Visit date|Record the areas the customer asked you to cover. Flag anything you could not reach while you were there.|Notes for the next visit
+House cleaning quote sheet|Room,Frequency,Minutes,Extras,Price|Estimate the time and price of a regular cleaning visit.|Keep the longer first visit separate from the recurring price.
+Deep cleaning checklist|Surface,Room,Task,Done,Revisit|Plan occasional cleaning jobs that fall outside the regular routine.|List the inside and outside of appliances separately when the scope differs.
+Office cleaning rounds|Zone,Task,Time,Initials,Issue|Record completed rounds in a shared office.|Use room numbers for areas that look alike on different floors.
+Window cleaning count|Side,Floor,Panes,Inside,Outside|Count panes and distinguish interior work from exterior work.|Count a divided window the same way throughout the quote.
+Carpet cleaning room sheet|Space,Area,Spot location,Finish,Notes|Keep a room-by-room record of carpet work.|Mark pre-existing discoloration separately from spots you worked on.
+Laundry service ticket|Item,Count in,Service,Count out,Charge|Check items into a laundry service and count them back out.|Give matching pieces separate lines when only one needs special treatment.
+Linen rotation sheet|Type,Clean,In use,In wash,Missing|See how many towels and sheets are available between visits.|Use a different line for each size so a stack of singles cannot hide a shortage of doubles.
+Post renovation cleaning list|Room,Trade finished,Task,Ready,Checked|Sequence cleanup as trades finish in different rooms.|Mark rooms that still need another visit after the final fittings go in.
+Restroom service log|Time,Area,Supplies,Action,Initials|Record checks and restocking throughout the day.|Write down what ran out before the next scheduled round.
+Cleaning supply cart checklist|Item,Target,Loaded,Returned,Refill|Prepare each cart for the next job.|Compare what came back with the starting count before restocking.
+#Vehicle ownership|Vehicle,Reference|Use the same distance units throughout. Keep shop receipts and photos with this record.|Next check or appointment
+Used car comparison|Vehicle,Distance,Price,Known work,Total|Compare asking prices after allowing for known repairs.|Use the same repair categories for every vehicle you are considering.
+Vehicle service history|Date,Odometer,Work,Shop,Receipt|Build a service history from a stack of repair invoices.|Put the odometer reading from the invoice beside the service date.
+Tire set record|Position,Brand,Size,Fitted at,Removed at|Tell which set of tires was on the vehicle at a particular mileage.|Include the spare if it rotates into service.
+Vehicle running costs|Month,Fuel,Service,Parking,Other|Compare the recurring costs of keeping a vehicle on the road.|Mark the months with long trips before comparing them with ordinary commuting.
+Parking expense log|Date,Location,Hours,Cost,Receipt|Match parking payments to visits or jobs.|Record extensions separately when you paid twice for one stay.
+Toll expense register|Date,Route,Trip ref,Charged,Checked|Match a toll statement to actual trips.|Compare the travel date with the date the charge posted.
+Car detailing checklist|Area,Requested,Condition,Completed,Note|Confirm what a detailing appointment covered.|Separate interior jobs from exterior work before checking the vehicle with the customer.
+Rental car return record|Point,Pickup,Return,Photo ref,Note|Compare the car at pickup and at drop-off.|Include the fuel reading and the location where you returned the keys.
+Vehicle parts purchase log|Part,Part no.,Source,Cost,Installed|Match replacement parts to receipts and installation dates.|Copy the part number before discarding the packaging.
+Road trip fuel budget|Leg,Distance,Efficiency,Fuel,Cost|Estimate fuel costs for each stretch of a route.|With miles per gallon, divide distance by mileage before multiplying by price per gallon.
+#Repair and maintenance|Job reference,Technician|Keep a record of what the customer reported before adding your own observations. Use a fresh sheet for each job.|Work still outstanding
+Repair intake ticket|Item,Reported issue,Accessories,Received|Check in an item for repair with everything that arrived with it.|List detachable cables or cases so they go back with the repaired item.
+Diagnostic test sheet|Symptom,Test,Expected,Observed|Record how you reproduced a fault.|Note the conditions under which the problem disappears as well as when it occurs.
+Parts waiting list|Job,Part,Ordered,Expected,Arrived|Find repair jobs held up by a missing part.|When a package arrives, mark just the parts inside it.
+Repair labor record|Operation,Start,Finish,Break,Hours|Show the time spent on individual repair steps.|Keep bench time separate from time spent waiting for parts.
+Maintenance backlog|Asset,Problem,Priority,Assigned,Target|Sort outstanding repair requests across a facility.|Note which work can be combined during the same shutdown.
+Preventive service calendar|Asset,Service,Interval,Last,Next|Schedule recurring service from the last completed visit.|If the interval is based on hours of use, label the reading instead of entering a date.
+Workshop bay schedule|Bay,Job,Start,Finish,Release|Reserve work bays and track overruns.|Leave room between jobs for clearing tools and moving equipment.
+Service call dispatch|Call ref,Area,Window,Assigned,Arrival|Allocate calls by location and appointment time.|Use the agreed window and record the actual arrival separately.
+Equipment downtime report|Asset,Stopped,Restored,Lost hours,Cause|Measure how long equipment was unavailable.|Split planned maintenance from unexpected outages when reviewing totals.
+Repair pickup checklist|Item,Work done,Test,Accessories,Collected|Return a repaired item with a clear account of what changed.|Demonstrate the original fault has cleared and check off each accessory.

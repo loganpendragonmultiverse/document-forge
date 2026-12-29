@@ -1,0 +1,1 @@
+QPDF via @jspawn/qpdf-wasm 0.0.2 (https://github.com/jsscheller/qpdf-wasm), Tesseract.js, Tesseract.js Core and English data (https://github.com/tesseract-ocr/tessdata_fast). English data is provided under the Apache License 2.0, see tesseract.js-LICENSE.txt. See accompanying license notices for the browser libraries.

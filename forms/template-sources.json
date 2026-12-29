@@ -1,0 +1,154 @@
+[
+  {
+    "file": "assets/templates/w-4.pdf",
+    "source": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+    "edition": "2026",
+    "source_sha256": "92444d8856ce55d9e25dca8b6d1420634fc68b11e1ab1f760916ea29ddd312b2",
+    "asset_sha256": "e01a7fa70ab2cab5becee43b262b9d5f054f0b563e9c09a00332ef899bcb4648"
+  },
+  {
+    "file": "assets/templates/w-9.pdf",
+    "source": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+    "edition": "March 2024 revision",
+    "source_sha256": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53",
+    "asset_sha256": "d0bad29b399b36ba0d6f9d32858afae5d0b75644c6e9dfc30331e99f63643f1f"
+  },
+  {
+    "file": "assets/templates/w-2.pdf",
+    "source": "https://www.irs.gov/pub/irs-pdf/fw2.pdf",
+    "edition": "Tax year 2026",
+    "source_sha256": "61eca7c81f16d3965819fe1f31be4fe68c1b2887a81f51172f1d2ed2b2b9f087",
+    "asset_sha256": "54a0a03206906705f7b27d0be3add4b280920647a2c878741fbcc88a6646ddab",
+    "source_pages": [
+      4,
+      5
+    ],
+    "use": "Copy B and following recipient instructions"
+  },
+  {
+    "file": "assets/templates/1099-nec.pdf",
+    "source": "https://www.irs.gov/pub/irs-pdf/f1099nec.pdf",
+    "edition": "December 2026 revision",
+    "source_sha256": "68a8f00078be6dd6a4912cc4209df317b31840d5fe19560222d39df9f2f7ff49",
+    "asset_sha256": "9aa6ea892e03286457b09ea7dd322b0dd54c7e74189d4e57e4517ce0a07041a1",
+    "source_pages": [
+      4,
+      5
+    ],
+    "use": "Copy B and following recipient instructions"
+  },
+  {
+    "file": "assets/templates/1099-misc.pdf",
+    "source": "https://www.irs.gov/pub/irs-pdf/f1099msc.pdf",
+    "edition": "December 2026 revision",
+    "source_sha256": "38051fe1cdce8fac5183a7e7b182b1a0de590dcfec3e4f66a156eba3f98943fa",
+    "asset_sha256": "8e5f56b138b79b309578fc9d0b26a7adcab8902d6767d74d0b41f716fa45c54a",
+    "source_pages": [
+      4,
+      5
+    ],
+    "use": "Copy B and following recipient instructions"
+  },
+  {
+    "file": "assets/templates/document-receipt.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "5b4bd0028da921310e7ba0c694b54d3a30525f6bdfdaabe88150614cb95b1e79"
+  },
+  {
+    "file": "assets/templates/notice-delivery-record.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "ed502ac00b71ee002e828c18a7169a74d810b862313951da6bc2264973b94649"
+  },
+  {
+    "file": "assets/templates/records-request.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "1794106079cd12d6828227c73ef031de1f7a3a3113998180789b9cc095d7a39f"
+  },
+  {
+    "file": "assets/templates/document-sharing-permission.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "07de96647b304f2ffa51ab8fd1134f6f6982a7ed1b2a808fa4322ed3070195cf"
+  },
+  {
+    "file": "assets/templates/move-in-condition-checklist.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "8238745adce0a2d5305c159ad27ed4ac345e097a2ffa0b8ceda7860ed2886aa8"
+  },
+  {
+    "file": "assets/templates/key-handover-receipt.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "64586d6165f10ccf651002d129f6301308abc84c96bc9eaf3ce40011408e7c17"
+  },
+  {
+    "file": "assets/templates/rental-maintenance-request.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "44311491d8d9edd98c4bf8568ba6dc2bde9646c2e4627cee46e94cbe675db477"
+  },
+  {
+    "file": "assets/templates/property-viewing-checklist.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "d69deaeba69f961f082e613ea8b40b35b06b6c65fd29c0017c2c63a4843048b3"
+  },
+  {
+    "file": "assets/templates/employee-timesheet.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "41b6bb0187b50e35f8dfcb36c99f28a02b892a77edffcea6cb55f33d85923df1"
+  },
+  {
+    "file": "assets/templates/expense-reimbursement.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "50b7cf03e37ae0ea72a05db0318a446ef014a4c98b17600ba89420a6f22a566b"
+  },
+  {
+    "file": "assets/templates/equipment-checkout.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "0d2d9519d699567bc0141f8311285a1c1dbdd902ad372d78a7452030ae350458"
+  },
+  {
+    "file": "assets/templates/work-handoff.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "adf6af83e533ec7a81b16e486451738733d3312357735123a65422c9149770e3"
+  },
+  {
+    "file": "assets/templates/service-invoice.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "a989aa23bb750d6f8dc18ec2e3973ebde5d7aa28746451dfb235ea58d2d87f01"
+  },
+  {
+    "file": "assets/templates/mileage-log.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "242782fd1835a5b27cbd143fabbbbe5c3c2ac3149ef6db97055e5fcf161cf3c4"
+  },
+  {
+    "file": "assets/templates/payment-receipt.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "9024aff13f85c7935085e196df82e736f2f918ea152148b8c0bc3d67f73ad278"
+  },
+  {
+    "file": "assets/templates/move-out-condition-checklist.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "dc06fb2efb620a599626c85c23d67f1e7375bcb697ab5827f581e860dadcc307"
+  },
+  {
+    "file": "assets/templates/equipment-return-receipt.pdf",
+    "source": "Original Document Forge form",
+    "edition": "December 2026",
+    "asset_sha256": "c2445225bcbc3b52eabf9c832274f094d822e04e3cdc496dfe294983729f3765"
+  }
+]

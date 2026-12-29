@@ -1,0 +1,347 @@
+body #workspace[hidden],
+#smart-area[hidden],
+#sign[hidden],
+#member[hidden],
+#code-step[hidden],
+#add-row[hidden],
+#attach-local[hidden] {
+  display: none !important;
+}
+body:has(#smart-area:not([hidden])) .intro,
+body:has(#smart-area:not([hidden])) .dfhome {
+  display: none;
+}
+body:has(#smart-area) #smart-area,
+#workspace.account-center {
+  max-width: 980px;
+  margin: 30px auto 70px;
+}
+.smart-area h1,
+.smart-hub h1 {
+  font:
+    normal clamp(34px, 5vw, 58px)/1.09 Georgia,
+    serif;
+  margin: 20px 0;
+}
+.smart-area p,
+.smart-hub p,
+.account-center p {
+  font-size: 17px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.smart-area label,
+.account-center label,
+.smart-hub label {
+  display: block;
+  font: 600 14px/1.5 system-ui;
+  color: #25493d;
+  min-width: 0;
+}
+.smart-area :is(input, textarea, select),
+.account-center input,
+.smart-hub :is(input, select) {
+  display: block;
+  margin: 5px 0 10px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 44px;
+  font: 16px system-ui;
+  padding: 9px;
+  background: white;
+  border-radius: 7px;
+  border: 1px solid #869e93;
+  color: #162f28;
+  box-sizing: border-box;
+}
+.smart-area input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  min-height: 22px;
+  accent-color: #16483b;
+}
+.smart-area textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+.smart-area :is(form, .smart-line),
+.smart-links {
+  padding: 18px;
+  border-radius: 12px;
+  background: #fffefa;
+  border: 1px solid #c7d6cc;
+  margin: 10px auto;
+}
+.smart-area .smart-line {
+  padding: 12px;
+  background: #ecf3ef;
+}
+.smart-head,
+.smart-line,
+.smart-filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  align-items: end;
+}
+.smart-line:not(.questions) {
+  grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr)) auto;
+}
+.smart-line:has(label:nth-child(4)) {
+  grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 1fr)) auto;
+}
+.smart-line:not(:has(label:nth-child(3))) {
+  grid-template-columns: 1.4fr 1fr auto;
+}
+.smart-line.questions {
+  grid-template-columns: 1fr;
+}
+.smart-line button {
+  margin-bottom: 10px;
+}
+.smart-area button,
+.account-center button,
+.smart-hub button {
+  min-height: 43px;
+  padding: 9px 14px;
+  font: 600 15px system-ui;
+  cursor: pointer;
+  border: 1px solid #8ba49b;
+  border-radius: 8px;
+}
+.smart-area .dfbtn,
+.account-center .dfbtn,
+.smart-hub .dfbtn {
+  color: white;
+  background: #15483c;
+}
+.smart-area output {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+#smart-warning,
+#design-notice,
+#account-message {
+  color: #883d1c;
+  font-weight: 600;
+}
+#smart-form .dfrow,
+.account-center details {
+  margin: 20px 0;
+}
+#email-display {
+  overflow-wrap: anywhere;
+}
+#personalize input,
+.account-center #code {
+  letter-spacing: 0.01em;
+}
+.account-center #code {
+  max-width: 240px;
+  letter-spacing: 0.25em;
+  font-size: 23px;
+}
+.account-center input {
+  max-width: 510px;
+}
+.tablewrap {
+  overflow-x: auto;
+}
+.tablewrap table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+  font: 15px/1.5 system-ui;
+}
+.tablewrap th,
+.tablewrap td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #bed0c9;
+  text-align: left;
+  vertical-align: top;
+}
+.tablewrap th:first-child {
+  width: 30%;
+}
+.tablewrap thead th {
+  background: #16483b;
+  color: #fff;
+}
+.tablewrap tbody td:last-child {
+  background: #e0eee5;
+}
+.smart-hub .cards,
+.intent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+.smart-hub .cards li,
+.intent-grid article {
+  margin: 0;
+  padding: 18px;
+  border-radius: 10px;
+  background: #fffefa;
+  border: 1px solid #bfcec5;
+  overflow-wrap: anywhere;
+}
+.smart-hub .cards a,
+.intent-grid h2 {
+  font:
+    23px/1.22 Georgia,
+    serif;
+  color: #153c35;
+}
+.smart-hub .cards p,
+.intent-grid p {
+  font-size: 15px;
+  margin: 0.6em 0 0;
+}
+.smart-hub .cards small {
+  display: block;
+  margin-bottom: 0.55rem;
+  color: #3c685d;
+}
+.smart-links {
+  background: #e5efe8;
+}
+.smart-links a {
+  margin: 5px 12px 5px 0;
+  display: inline-block;
+  font-weight: 600;
+}
+.smart-hub .cards [hidden],
+.smart-hub [hidden] {
+  display: none !important;
+}
+.smart-hub #pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.smart-hub #pager button {
+  background: white;
+  color: #15483c;
+}
+.smart-hub button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+@media (max-width: 900px) {
+  .smart-area .smart-line:not(.questions) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .header.wrap .primary-nav {
+    grid-template-columns: repeat(4, auto);
+    column-gap: 9px;
+  }
+}
+@media (max-width: 650px) {
+  .smart-head,
+  .smart-filters,
+  .smart-hub .cards,
+  .intent-grid {
+    grid-template-columns: 1fr;
+  }
+  .smart-area form {
+    padding: 10px;
+  }
+  .smart-area .smart-line:not(.questions) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .smart-line button {
+    margin: 0;
+  }
+  .smart-area button {
+    width: 100%;
+    white-space: normal;
+  }
+  .smart-area #make-smart {
+    height: auto;
+  }
+  .dfrow a {
+    overflow-wrap: anywhere;
+  }
+  .smart-area h1 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 380px) {
+  .header.wrap .primary-nav {
+    grid-template-columns: repeat(3, auto);
+  }
+}
+
+/* Final layout */
+.smart-area h1,
+.smart-hub h1 {
+  letter-spacing: -0.025em;
+  word-spacing: normal;
+}
+.header.wrap .primary-nav a:last-child {
+  grid-column: auto;
+}
+.smart-area h2,
+.smart-hub h2 {
+  letter-spacing: -0.02em;
+}
+.smart-area .smart-line.questions {
+  grid-template-columns: minmax(0, 1fr);
+}
+.smart-area .questions textarea {
+  min-height: 98px;
+}
+.smart-area label {
+  overflow-wrap: anywhere;
+}
+#guided45:not([hidden]) {
+  margin: 14px 0;
+  background: #e5efe7;
+  padding: 15px 18px;
+  border-radius: 12px;
+  display: flex;
+  gap: 9px 18px;
+  flex-wrap: wrap;
+}
+#guided45 a {
+  color: #15483c;
+}
+@media (max-width: 720px) {
+  .tablewrap table,
+  .tablewrap tbody,
+  .tablewrap tr,
+  .tablewrap th:first-child {
+    display: block;
+    min-width: 0;
+    width: auto;
+  }
+  .tablewrap thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .tablewrap tbody th {
+    background: #16483b;
+    color: white;
+  }
+  .tablewrap td {
+    display: grid;
+    grid-template-columns: 5em 1fr;
+    gap: 10px;
+    padding: 7px 10px;
+  }
+  .tablewrap td::before {
+    content: attr(data-label);
+    font-weight: 600;
+  }
+  .tablewrap tr {
+    margin-bottom: 12px;
+  }
+}

@@ -1,0 +1,66 @@
+#College and study|Student,Term|Check dates against the latest course schedule. Note anything you need to ask an instructor at the bottom.|Questions for office hours
+Semester deadline calendar|Course,Assignment,Weight,Due,Start by|See which weeks have several assignments due together.|Work back from the earliest deadline to leave yourself a revision day.
+Scholarship application planner|Award,Materials,Reference,Deadline,Sent|Keep track of required pieces for each application.|Record the deadline for the recommendation separately if it comes earlier.
+Textbook cost comparison|Course,Edition,Buy used,Rent,Return by|Compare buying and renting the books on your reading list.|Check the edition and whether an access code comes with the book.
+Study group agenda|Topic,Lead,Question,Minutes,Follow-up|Give everyone a part to prepare for a study session.|Choose a practice problem the whole group can work through together.
+Lecture question log|Lecture,Key idea,Question,Source,Answer|Mark gaps in lecture notes while the topic is fresh.|Record a slide or page number so you can return to the exact explanation.
+Essay outline worksheet|Section,Claim,Evidence,Source|Plan the argument before writing a first draft.|Read the claims in order to check whether each one builds on the last.
+Research citation tracker|Author,Short title,Page,Idea,Used in|Keep quotations and ideas connected to their sources.|Use quotation marks for exact words even in your working notes.
+Flashcard review schedule|Deck,Due,Reviewed,Missed,Next|Plan another round of practice for difficult cards.|Split a large deck by topic to see where most mistakes occur.
+Group assignment roles|Section,Owner,First draft,Reviewer,Final|Divide a group assignment and leave time to combine the parts.|Assign someone to check the references after the sections come together.
+Course transfer checklist|Old course,Credits,New course,Status,Reply|Follow up on course equivalency requests.|Keep the syllabus from the term you actually took the course.
+#Classroom management|Class,Instructor|Use a class code or initials for individual learners. Keep the working copy with your teaching notes.|Changes for the next lesson
+Classroom seating plan|Desk,Student ID,Group,Partner,Notes|Assign seats and table groups by desk number.|Label seats from the front of the room so a substitute can follow the same order.
+Substitute teacher schedule|Time,Class,Activity,Materials,Room|Leave a substitute a usable plan for the day.|Include where to find the first activity before students arrive.
+Classroom job rotation|Job,Week one,Week two,Week three,Week four|Rotate responsibilities fairly across a class.|Pair an experienced helper with someone learning a job for the first time.
+Small group rotation|Time,Station,Group,Task,Next stop|Move groups through several learning stations.|Walk through the sequence once to check that no station has two groups at once.
+Lesson resource index|Topic,Resource,Level,Format,Location|Find teaching materials by topic and level.|Label the student copy separately from the answer key.
+Homework collection sheet|Student ID,Due,Received,Returned,Redo|Follow an assignment from collection to return.|Keep a new submission date when a learner hands in a correction.
+Class discussion tracker|Topic,Prompt,Response,Next question|Capture ideas worth revisiting after a class discussion.|Keep a short phrase from the discussion so the next lesson can pick up where it stopped.
+Classroom reading conference|Book,Page,Observation,Practice,Next date|Record what a learner worked on during a reading conference.|Use a page reference to revisit a passage together.
+Science fair project tracker|Project,Question,Stage,Materials,Review|Check the progress of multiple science fair entries.|Schedule a review before students begin putting the display together.
+Class library wishlist|Title,Author,Level,Requested by,Status|Collect suggestions for the next classroom book order.|Check existing copies and editions before marking a title for purchase.
+#Sports and recreation|Team or club,Session date|Check the schedule with the organizer. Add any venue or timing changes below before sharing the sheet.|Update for the team
+Team practice plan|Drill,Goal,Minutes,Group,Equipment|Divide a practice session into timed activities.|Put equipment changes between drills into the total time.
+Game day lineup|Position,Starter,Reserve,Period,Change|Plan who starts each part of a game.|Keep the previous lineup when you change positions between periods.
+Player substitution log|Period,Time,Out,In,Position|Reconstruct which players were on the field at a given time.|Use the match clock rather than the time on your phone.
+Tournament fixture list|Round,Match,Venue,Start,Result|Coordinate match times across playing areas.|Leave a placeholder for the winner of an earlier match.
+League standings sheet|Team,Played,Won,Drawn,Lost|Update a league table after each round.|Check that wins, draws and losses add up to games played for each team.
+Sports equipment issue sheet|Player ID,Item,Size,Number,Returned|Keep uniforms and equipment matched to the right player.|Record jersey numbers as well as sizes before handing them out.
+Team snack schedule|Match,Date,Family,Count,Confirmed|Share refreshment duties across home and away games.|Update the head count when several teams share a session.
+Pool lane booking sheet|Time,Lane,Group,Coach,End|Schedule club training across several swimming lanes.|Mark the lanes reserved for other groups before assigning your own.
+Chess match record|Board,White,Black,Result,Round|Collect board results from a club chess match.|Use the colors played to distinguish a win from the home team’s point of view.
+Running session journal|Date,Route,Distance,Time,Pace|Compare your times on familiar routes.|Keep distances in one unit and label stops if they are included in the time.
+#Clubs and libraries|Organization,Season|Choose one short reference for every item or activity. Record decisions that need a vote in the notes area.|For the next club meeting
+Book club discussion planner|Chapter,Page,Prompt,Passage,Lead|Prepare questions for a reading group.|Include a chapter reference as well as a page for readers with different editions.
+Club activity calendar|Date,Activity,Host,Location,Cost|Line up a season of activities with willing hosts.|Confirm the venue before listing a date as final.
+Member dues register|Member ID,Due,Received,Date,Open|Track club dues without listing payment details.|Apply a partial payment to the correct season before carrying a balance forward.
+Library hold request log|Book,Requested,Queue,Collect by,Picked up|Keep reserved books from missing their pickup windows.|Move a hold to the collection list only when the library confirms it is ready.
+Reading challenge card|Category,Title,Author,Finished,Rating|Choose a book for each theme in a reading challenge.|Decide ahead of time whether one book can count for several themes.
+Community garden plot list|Plot,Gardener ID,Start,Renew by,Status|Manage renewals for shared garden spaces.|Use plot numbers that match the signs on the ground.
+Club equipment reservations|Item,Member ID,From,Until,Collected|Reserve shared equipment for future club sessions.|Allow time to check an item back in before the next booking.
+Library donation sorting sheet|Title,Condition,Copies,Decision,Shelf|Decide which donated books to add to a collection.|Check for duplicates before assigning a shelf location.
+Volunteer orientation checklist|Topic,Guide,Date,Practice,Done|Help a new volunteer find the people and places they need.|End the walkthrough by having the volunteer locate the next shift schedule.
+Club competition entries|Entry ID,Category,Class,Received,Result|Sort entries before a club competition.|Use an entry number rather than a name on judging copies.
+#Music and performance|Production,Rehearsal date|Mark the version of any script or score you are using. Put changes for the next rehearsal at the bottom.|Notes for rehearsal
+Music practice journal|Piece,Section,Tempo,Minutes,Next goal|Keep a record of the passages that need another practice session.|Mark the exact bar or rehearsal letter where you stopped.
+Band set list planner|Number,Title,Length,Lead,Transition|Build a set that fits the time available.|Include time spent tuning or changing instruments between pieces.
+Stage cue sheet|Cue ID,Trigger,Operator,Action,Reset|Give the stage crew a common list of cues.|Choose a visible action or precise line as the trigger for each cue.
+Prop tracking sheet|Prop,Scene,Starts at,Used by,Ends at|Follow props from preset through the last scene.|Record who carries an item offstage before it is needed again.
+Costume change planner|Performer,Scene,Change,Time,Helper|Find costume changes that need extra help backstage.|Time the change from the exit to the next entrance during rehearsal.
+Rehearsal call sheet|Time,Scene,Called,Room,Release|Tell each performer when to arrive and when they finish.|Group scenes that use the same performers to reduce long waits.
+Audition time slots|Slot,Candidate ID,Piece,Room,Seen|Schedule auditions and track arrivals.|Leave a short interval for the panel to finish its notes.
+Soundcheck input list|Channel,Source,Position,Monitor,Checked|Match each sound source to a channel before rehearsal.|Keep the same channel numbers on the stage plan and at the mixing desk.
+Instrument loan record|Instrument,Asset ID,Case,Issued,Due|Check the pieces that travel with a loaned instrument.|List the stand and detachable parts as well as the case.
+Theater ticket allocation|Section,Seats,Held for,Release by,Used|Keep track of seats reserved for guests or production staff.|Give each hold a release time so empty seats can be offered again.
+#Writing and publishing|Working title,Edition|Keep the chapter or page reference tied to a particular draft. Use the notes box for changes that affect more than one section.|Changes across the manuscript
+Chapter outline planner|Chapter,Viewpoint,Goal,Turning point|See the shape of a story before drafting each chapter.|Write what changes by the end of each chapter and compare adjacent entries.
+Character continuity sheet|Character,Detail,First seen,Later scene|Catch details that change unintentionally across a story.|Record which character knows a fact as well as when the reader learns it.
+Story timeline worksheet|Story date,Scene,Location,Elapsed time|Check how much time passes between scenes.|Allow time for a character to travel between locations before the next scene.
+Worldbuilding reference sheet|Place,Rule,Exception,Source scene|Keep fictional rules consistent while revising.|Write down any exception the first time you use it in a scene.
+Manuscript revision tracker|Chapter,Issue,Planned edit,Pass,Checked|Plan separate revision passes for a long draft.|Keep small word changes for a later pass if a whole scene may move.
+Beta reader feedback log|Chapter,Reader ID,Observation,Decision|Compare reader comments without losing the passage they refer to.|Mark where two readers had the same question even if they suggested different fixes.
+Submission tracker|Publication,Piece,Sent,Reply by,Result|Follow stories and articles sent out for consideration.|Note when a submission closes so you can check the current status later.
+Book launch checklist|Task,Format,Owner,Deadline,Done|Coordinate release tasks for several book formats.|Check each format separately because its cover and page layout may differ.
+Proof correction log|Page,Line,Current,Replace with,Verified|Send a typesetter a clear list of corrections.|Include several surrounding words when a line number could change.
+Writing session record|Date,Project,Start count,End count,Minutes|Compare time spent drafting across projects.|Mark revision sessions separately so a shorter draft still reflects the work you did.

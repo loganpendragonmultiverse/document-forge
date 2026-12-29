@@ -47,3 +47,15 @@ assert.equal(
   readFileSync(".github/CODEOWNERS", "utf8").trim(),
   "* @LoganPendragonmulti",
 );
+
+// Every variant picker should be able to open all siblings of the same form.
+const library = readFileSync("site/templates.html", "utf8");
+const variants = Array.from(
+  library.matchAll(/<li [^>]*data-bundle="[^"]+"[^>]*>\s*<a href="([^"]+)"/g),
+  (m) => m[1],
+);
+assert.ok(variants.length > 0);
+assert.deepEqual(
+  variants.filter((path) => !/^template-[a-z0-9-]+\.html$/.test(path)),
+  [],
+);

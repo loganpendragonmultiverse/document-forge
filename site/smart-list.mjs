@@ -169,8 +169,12 @@ function render(save = true) {
         start.disabled = !picker.value;
       };
       start.onclick = () => {
-        if (picker.value)
-          location.assign("./?smart=" + picker.value + "#workspace");
+        const choice = guided.find((item) => item.key === picker.value);
+        if (choice && /^[a-z0-9-]+$/.test(choice.key)) {
+          location.assign(
+            "./?smart=" + encodeURIComponent(choice.key) + "#workspace",
+          );
+        }
       };
       li.append(picker, start);
     }

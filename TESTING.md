@@ -10,3 +10,8 @@ Use the environment in DEVELOPMENT.md. Never use customer documents, real signat
 For changes to page tools, check the result in an independent reader. Try a rotated scan, a two-page form and an image-only PDF. Confirm page order, orientation, text selection and file size where applicable. For field changes, check the last line of long entries, non-ASCII names and undo after a zoom. For signatures, inspect the downloaded result at high zoom. Review a narrow touch layout and keyboard navigation.
 
 The automated suite samples workflows. It cannot certify every form, guarantee OCR quality or establish physical-device compatibility.
+
+
+## Form packets and comparison
+
+The browser test generates a local fillable PDF, checks duplicate names, rejects malformed rows, resumes from a receipt and compares changed field values at desktop and narrow width. Run node tests/packets.mjs for CSV and amount boundaries.

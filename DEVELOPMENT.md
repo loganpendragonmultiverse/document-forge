@@ -9,3 +9,8 @@ Use Node.js 24, npm and a Linux shell for development. Run npm ci, then npx play
 - forms contains supporting definitions and provenance for earlier sets. The site directory contains the complete runnable distribution. The historical definitions cover only part of the library. The optional Python layout helpers for the grouped forms use ReportLab and Beautiful Soup. They are unnecessary to run the app.
 
 Run npm run check, npm test, npm run browser and npm run build before a release. Keep version and changelog aligned. Publish the verified tag archive and SHA256SUMS. GitHub Pages publishes only site from main. Check its revision marker against the deployment commit. Changes go through pull requests and maintainer review.
+
+
+## Form packets and comparison
+
+The Packets page runs locally with PDF-lib and PDF.js. Comparison combines interactive field values and widget positions with page render fingerprints at 1200 pixels. It does not authenticate signatures or detect every subpixel variation. Use unsigned templates with Latin text. Large packets stay in memory until you leave the page.

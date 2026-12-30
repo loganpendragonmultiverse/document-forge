@@ -58,6 +58,75 @@ try {
     return r.abort();
   });
   const go = (path) => page.goto(base + path);
+  await go("packets.html");
+  const example = async (value) =>
+    Buffer.from(
+      await page.evaluate(async (v) => {
+        const pdf = await PDFLib.PDFDocument.create();
+        const field = pdf.getForm().createTextField("Customer");
+        field.setText(v);
+        field.addToPage(pdf.addPage(), {
+          x: 12,
+          y: 14,
+          width: 160,
+          height: 24,
+        });
+        return Array.from(await pdf.save());
+      }, value),
+    );
+  const original = {
+    name: "blank.pdf",
+    mimeType: "application/pdf",
+    buffer: await example("Before"),
+  };
+  await page.setInputFiles("#form", original);
+  await page.setInputFiles("#data", {
+    name: "people.csv",
+    mimeType: "text/csv",
+    buffer: Buffer.from("Customer\nAvery\n,extra\nAvery"),
+  });
+  await page.click("#load");
+  await page.click("#review");
+  await page.click("#make");
+  await page.waitForFunction(
+    () => document.querySelectorAll("#rows a").length === 2,
+  );
+  assert.match(await page.locator("#rows").innerText(), /Column count/);
+  assert.notEqual(
+    ...(await page
+      .locator("#rows a")
+      .evaluateAll((xs) => xs.map((x) => x.download))),
+  );
+  const [proof] = await Promise.all([
+    page.waitForEvent("download"),
+    page.click("#receipt"),
+  ]);
+  await page.setInputFiles("#prior", {
+    name: "receipt.json",
+    mimeType: "application/json",
+    buffer: await readFile(await proof.path()),
+  });
+  await page.click("#load");
+  await page.click("#review");
+  await page.waitForFunction(() =>
+    document.querySelector("#rows").innerText.includes("Already generated"),
+  );
+  await page.setInputFiles("#before", original);
+  await page.setInputFiles("#after", {
+    ...original,
+    buffer: await example("After"),
+  });
+  await page.click("#compare");
+  await page.waitForFunction(() =>
+    document.querySelector("#changes").innerText.includes("Value changed"),
+  );
+  await page.setViewportSize({ width: 390, height: 844 });
+  assert(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  await page.setViewportSize({ width: 1260, height: 840 });
   await go("");
   await page.click("#demo");
   await page.locator("#fields input").first().fill("Avery");

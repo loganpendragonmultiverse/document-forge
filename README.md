@@ -46,3 +46,8 @@ Version 5.0.0 is the first open-source edition. The hosted Lab has retired. Fixe
 ## License
 
 Original code and forms are available under the [MIT license](LICENSE). See [third-party notices](THIRD-PARTY.md) for libraries, fonts, language data and government forms.
+
+
+## Form packets and comparison
+
+Open Packets to fill text fields from a CSV, apply ISO dates and US dollar formatting, and attach PDFs in the displayed order. Save each generated PDF before downloading a receipt. Reimport the receipt to skip unchanged successful rows. The receipt tracks generation, not whether your browser saved a download. Treat receipts and exported mappings as private files.

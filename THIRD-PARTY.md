@@ -2,7 +2,7 @@
 
 The MIT license at the root covers original Document Forge material. Retain the notices under site/assets with every distribution.
 
-- Mozilla PDF.js, its worker, character maps, standard fonts and WebAssembly components ship alongside PDFJS-LICENSE.txt and notices in the corresponding asset directories.
+- Mozilla PDF.js, its worker, character maps, standard fonts and WebAssembly components ship alongside PDFJS-LICENSE.txt and notices in the corresponding asset directories. Document Forge modifies the worker’s attachment filename normalization to consume escaped separators in a single pass.
 - pdf-lib and the fontkit bundle include PDFLIB-LICENSE.txt and FONTKIT-NOTICE.txt.
 - Noto Sans includes NOTO-LICENSE.txt.
 - The local43 directory contains the QPDF WebAssembly build, Tesseract.js, its core and English recognition data. See its NOTICE.txt and accompanying license files.

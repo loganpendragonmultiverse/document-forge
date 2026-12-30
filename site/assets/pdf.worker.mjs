@@ -38846,7 +38846,20 @@ class FileSpec {
   get filename() {
     const item = FileSpec.pickPlatformItem(this.root);
     if (item && typeof item === "string") {
-      return stringToPDFString(item, true).replaceAll("\\\\", "\\").replaceAll("\\/", "/").replaceAll("\\", "/");
+      // Document Forge modification, 2026-12-29. Decode escaped separators
+      // once, consuming a following slash only after the last backslash.
+      const name = stringToPDFString(item, true);
+      let normalized = "";
+      for (let i = 0; i < name.length; ++i) {
+        if (name[i] !== "\\") {
+          normalized += name[i];
+          continue;
+        }
+        if (name[i + 1] === "\\") ++i;
+        if (name[i + 1] === "/") ++i;
+        normalized += "/";
+      }
+      return normalized;
     }
     return "";
   }

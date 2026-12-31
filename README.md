@@ -2,7 +2,15 @@
 
 Fill out a PDF, sign a copy or make a new document from a template. The editor runs in your browser. You can work with the sample before opening any of your own paperwork.
 
-[Open Document Forge](https://loganpendragonmultiverse.github.io/document-forge/) · [Download v5.0.0](https://github.com/loganpendragonmultiverse/document-forge/releases/tag/v5.0.0)
+[Open Document Forge](https://loganpendragonmultiverse.github.io/document-forge/) · [Download v5.1.0](https://github.com/loganpendragonmultiverse/document-forge/releases/tag/v5.1.0)
+
+## 5.1.0 · Local PDF packets and revision comparison
+
+Map CSV columns to form fields, validate dates and amounts, attach PDFs in order and resume generation with a local receipt. Compare completed PDFs by field value, widget location and rendered page. Open the affected page from either copy.
+
+Open Packets in the editor, choose an unsigned text form and a CSV with unique headers, and preview rows before generating.
+
+Receipts track generation and contain filenames and fingerprints. Save each file before retaining a receipt. Render comparisons do not authenticate signatures or detect every subpixel change.
 
 ## Quick start
 

@@ -14,3 +14,7 @@ Run npm run check, npm test, npm run browser and npm run build before a release.
 ## Form packets and comparison
 
 The Packets page runs locally with PDF-lib and PDF.js. Comparison combines interactive field values and widget positions with page render fingerprints at 1200 pixels. It does not authenticate signatures or detect every subpixel variation. Use unsigned templates with Latin text. Large packets stay in memory until you leave the page.
+
+## 5.1.0 verification
+
+Open Packets in the editor, choose an unsigned text form and a CSV with unique headers, and preview rows before generating. Receipts track generation and contain filenames and fingerprints. Save each file before retaining a receipt. Render comparisons do not authenticate signatures or detect every subpixel change.
